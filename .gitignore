@@ -1,0 +1,12 @@
+# secret and environment
+.env
+*.pem
+
+#python
+__pycache__/
+.venv/
+
+#terraform state (can contain secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
